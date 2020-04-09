@@ -1,8 +1,8 @@
 Homework from Class 1:
 
-1)  Install Python on your own computer.  Go to Python.org, find Downloads, download version 3.7 or 3.8 (whichever is available) version and install.
+1) Install Python on your own computer.  Go to Python.org, find Downloads, download version 3.7 or 3.8 (whichever is available) version and install.
 
-2)  Create a Python file (name ends in “.py”, for example: “IrvKalb_Homework1.py”) that shows examples of assignment statements, using a total of 16 variables (make up variable names not used in class).  
+2) Create a Python file (name ends in “.py”, for example: “IrvKalb_Homework1.py”) that shows examples of assignment statements, using a total of 16 variables (make up variable names not used in class).  
 
 4 integers
 
